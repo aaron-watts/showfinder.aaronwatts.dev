@@ -1,0 +1,106 @@
+{
+    "69327": {
+        "id": 3784688,
+        "url": "https://www.tvmaze.com/episodes/3784688/common-side-effects-2x01-tba",
+        "name": "TBA",
+        "season": 2,
+        "number": 1,
+        "type": "regular",
+        "airdate": "2027-01-24",
+        "airtime": "23:00",
+        "airstamp": "2027-01-25T04:00:00+00:00",
+        "runtime": 30,
+        "rating": {
+            "average": null
+        },
+        "image": null,
+        "summary": null,
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/3784688"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/69327",
+                "name": "Common Side Effects"
+            }
+        }
+    },
+    "112": {
+        "id": 3621230,
+        "url": "https://www.tvmaze.com/episodes/3621230/south-park-29x06-tba",
+        "name": "TBA",
+        "season": 29,
+        "number": 6,
+        "type": "regular",
+        "airdate": "2026-11-25",
+        "airtime": "22:00",
+        "airstamp": "2026-11-26T03:00:00+00:00",
+        "runtime": 30,
+        "rating": {
+            "average": null
+        },
+        "image": null,
+        "summary": null,
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/3621230"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/112",
+                "name": "South Park"
+            }
+        }
+    },
+    "60458": {
+        "id": 3682675,
+        "url": "https://www.tvmaze.com/episodes/3682675/blade-runner-2099-1x01-tba",
+        "name": "TBA",
+        "season": 1,
+        "number": 1,
+        "type": "regular",
+        "airdate": "2026-11-25",
+        "airtime": "",
+        "airstamp": "2026-11-25T12:00:00+00:00",
+        "runtime": null,
+        "rating": {
+            "average": null
+        },
+        "image": null,
+        "summary": null,
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/3682675"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/60458",
+                "name": "Blade Runner 2099"
+            }
+        }
+    },
+    "75029": {
+        "id": 3684047,
+        "url": "https://www.tvmaze.com/episodes/3684047/neuromancer-1x01-tba",
+        "name": "TBA",
+        "season": 1,
+        "number": 1,
+        "type": "regular",
+        "airdate": "2027-01-22",
+        "airtime": "",
+        "airstamp": "2027-01-22T12:00:00+00:00",
+        "runtime": null,
+        "rating": {
+            "average": null
+        },
+        "image": null,
+        "summary": null,
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/3684047"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/75029",
+                "name": "Neuromancer"
+            }
+        }
+    }
+}
