@@ -35,6 +35,6 @@ jobs:
         run: |
           git config --global user.name 'Gitub Action'
           git config --global user.email 'action@github.com'
-          git add schedule.json
+          git add shows.ics
           git commit -m "automated commit"
           git push
