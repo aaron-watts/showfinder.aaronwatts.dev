@@ -1,4 +1,4 @@
-prod_env: 0
+prod_env: 1
 filename: "shows"
 url_base: "https://api.tvmaze.com/shows/"
 url_query: "?embed=nextepisode"
