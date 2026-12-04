@@ -23,20 +23,33 @@ main #home *:not(.notice) {
     text-align: center;
 }
 
-h1 > svg {
-    fill: var(--text);
+h1 svg {
     height: 1.4em;
-    width: auto;
-    margin: -.3em 0;
-}
-
-button > svg {
-    fill: var(--accent-text);
-    height: 1.5em;
     width: 1.5em;
     margin: -.3em 0;
 }
 
+button svg {
+  margin: -.3em 0;
+  height: 1.4em;
+  width: 1.4em;
+}
+
+symbol#icon-tv {
+  color: var(--text);
+}
+
+symbol#icon-search {
+  color: var(--accent-text);
+}
+/*
+search button svg {
+    height: 1.5em;
+    width: 1.5em;
+    margin: -.3em 0;
+    color: var(--accent-text);
+}
+*/
 table {
     width: 100%;
 }
