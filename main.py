@@ -85,23 +85,38 @@ def create_cal(schedule):
     return cal
 
 
+def event_exists(event, schedule):
+    desc_split = re.split(r'\W+', event.description)
+    cal_episode_id = desc_split[-1]
+    cal_show_id = desc_split[-2]
+
+    for show_id, show in schedule.items():
+        show_match = str(show_id) == str(cal_show_id)
+        episode_match = str(show['id']) == str(cal_episode_id)
+        if show_match and episode_match:
+            return show_id
+
+    return None
+
+
 def update_cal(cal, schedule):
     store = EventStore(cal)
 
     for event in cal.timeline:
-        desc_split = re.split(r'\W+', event.description)
-        cal_episode_id = desc_split[-1]
-        cal_show_id = desc_split[-2]
+        show_id = event_exists(event, schedule)
+        if show_id is not None:
+            store.edit(
+                    event.uid,
+                    create_event(schedule[show_id], show_id)
+                    )
+            schedule.pop(show_id)
 
-        for show_id, show in schedule.items():
-            show_match = str(show_id) == str(cal_show_id)
-            episode_match = str(show['id']) == str(cal_episode_id)
-            if show_match and episode_match:
-                store.edit(
-                        event.uid,
-                        create_event(show, show_id)
-                        )
+    return store
 
+
+def add_new_shows(store, schedule):
+    for show_id, show in schedule.items():
+        store.add(create_event(show, show_id))
     return store
 
 
@@ -145,7 +160,8 @@ def main():
             except CalendarParseError as err:
                 print(f"Failed to parse '{file}': {err}")
             else:
-                update_cal(cal, schedule)
+                store = update_cal(cal, schedule)
+                add_new_shows(store, schedule)
                 write_to_ics(ics_shows, cal)
 
     else:
