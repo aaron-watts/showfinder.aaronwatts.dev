@@ -60,7 +60,8 @@ th:last-of-type {
     width: 20%;
 }
 
-.hidden {
+.hidden,
+.noscript {
     display: none;
 }
 
