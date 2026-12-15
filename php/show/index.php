@@ -1,11 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<?php include_once("../partials/head.php") ?>
+<?php
+
+$root = dirname(__DIR__) . DIRECTORY_SEPARATOR;
+
+define('PARTIALS', $root . 'partials' . DIRECTORY_SEPARATOR);
+
+?>
+
+<?php include_once(PARTIALS . "head.php") ?>
 
 <body>
 
-<?php include_once("../partials/header.php") ?>
+<?php include_once(PARTIALS . "header.php") ?>
 
   <main>
     <p id="back"><a href="">Back to search results</a></p>
@@ -39,11 +47,11 @@
     </div>    
   </main>
 
-<?php include_once("../partials/error.php") ?>
+<?php include_once(PARTIALS . "error.php") ?>
 
-<?php include_once("../partials/noscript.php") ?>
+<?php include_once(PARTIALS . "noscript.php") ?>
 
-<?php include_once("../partials/footer.php") ?>
+<?php include_once(PARTIALS . "footer.php") ?>
 
 <script src="/assets/script/show.js"></script>
 
