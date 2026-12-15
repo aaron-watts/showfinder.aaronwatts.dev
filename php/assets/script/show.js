@@ -7,6 +7,8 @@ document.addEventListener('DOMContentLoaded', async function(_evt) {
 
   const show = await fetchShow(id);
 
+  if (!fetchShow) return;
+
   const { firstSeason, bySeason } = getSeasons(show._embedded.episodes);
 
   showElem.querySelector('.show__header--title').textContent = show.name;
@@ -35,6 +37,8 @@ document.addEventListener('DOMContentLoaded', async function(_evt) {
     clearTable(table);
     updateTable(table, season, bySeason[season]);
   });
+
+  showElem.classList.remove('hidden');
 });
 
 function referrerIsValid(referrer) {
@@ -59,6 +63,12 @@ function setBackNavigation() {
   }
 }
 
+function handleError(message) {
+  const error = document.querySelector('#error');
+  error.querySelector('.error__message').textContent = message;
+  error.classList.remove('hidden');
+}
+
 async function fetchShow(id) {
   try {
     const response = await fetch(
@@ -73,7 +83,8 @@ async function fetchShow(id) {
 
     return show;
   } catch (error) {
-    console.log(error.message);
+    handleError(error.message);
+    return false;
   }
 }
 

@@ -10,7 +10,7 @@
   <main>
     <p id="back"><a href="">Back to search results</a></p>
 
-    <div class="show noscript">
+    <div class="show noscript hidden">
       <div class="show__header">
         <h2 class="show__header--title"></h2>
         <p class="show__header--id"></p>
@@ -39,7 +39,10 @@
     </div>    
   </main>
 
+<?php include_once("../partials/error.php") ?>
+
 <?php include_once("../partials/noscript.php") ?>
+
 <?php include_once("../partials/footer.php") ?>
 
 <script src="/assets/script/show.js"></script>

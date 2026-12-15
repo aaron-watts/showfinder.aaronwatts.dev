@@ -3,7 +3,8 @@
 document.addEventListener('DOMContentLoaded', async function(_evt) {
   const q = new URLSearchParams(this.location.search).get('q');
   const searchSummary = document.querySelector('.search__summary');
-
+  const results = document.querySelector('.results');
+  
   if (!q || !q.length) {
     console.log('no query');
     searchSummary.textContent = "Error: No search  query found!"
@@ -15,9 +16,10 @@ document.addEventListener('DOMContentLoaded', async function(_evt) {
 
   const shows = await search(q);
 
+  if (!shows) return;
+
   for (const show of shows) {
     const link = `/show/?id=${show.show.id}`;
-    const results = document.querySelector('.results');
     const template = document.querySelector('#result');
     const clone = document.importNode(template.content, true);
 
@@ -43,8 +45,15 @@ document.addEventListener('DOMContentLoaded', async function(_evt) {
 
     results.appendChild(clone);
   }
- 
+
+  results.classList.remove('hidden');
 });
+
+function handleError(message) {
+  const error = document.querySelector('#error');
+  error.querySelector('.error__message').textContent = message;
+  error.classList.remove('hidden');
+}
 
 async function search(q) {
   try {
@@ -58,6 +67,7 @@ async function search(q) {
 
     return results;
   } catch (error) {
-    console.log(error.message);
+    handleError(error.message);
+    return false;
   }
 }
