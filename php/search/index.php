@@ -32,9 +32,9 @@ define('PARTIALS', $root . 'partials' . DIRECTORY_SEPARATOR);
     </div>
   </main>
 
-<?php include_once("../partials/error.php") ?>
+<?php include_once(PARTIALS . "error.php") ?>
 
-<?php include_once("../partials/noscript.php") ?>
+<?php include_once(PARTIALS . "noscript.php") ?>
 
 <?php include_once(PARTIALS . 'footer.php') ?>
 
