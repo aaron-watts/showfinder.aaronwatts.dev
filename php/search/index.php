@@ -18,7 +18,7 @@ define('PARTIALS', $root . 'partials' . DIRECTORY_SEPARATOR);
   <main>
     <p class="search__summary">Showing results for</p>
 
-    <div class="results noscript">
+    <div class="results noscript hidden">
       <template id="result">
         <div class="result">
           <div class="result__info">
@@ -32,7 +32,10 @@ define('PARTIALS', $root . 'partials' . DIRECTORY_SEPARATOR);
     </div>
   </main>
 
+<?php include_once("../partials/error.php") ?>
+
 <?php include_once("../partials/noscript.php") ?>
+
 <?php include_once(PARTIALS . 'footer.php') ?>
 
 <script src="/assets/script/search.js"></script>
