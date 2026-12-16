@@ -22,7 +22,7 @@ define('PARTIALS', $root . 'partials' . DIRECTORY_SEPARATOR);
       <template id="result">
         <div class="result">
           <div class="result__info">
-            <h3 class="result__title"><a></a></h3>
+            <h2 class="result__title"><a></a></h2>
             <p class="result__id"></p>
             <p class="result__status"></p>
           </div>
