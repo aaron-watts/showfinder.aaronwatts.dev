@@ -1,21 +1,11 @@
-h1,
-.search-result span,
-.search-result img,
-#back-to-search {
-    cursor: pointer;
-    padding-top: 1rem;
+a:has(h1) {
+  text-decoration: none;
 }
 
-.search-result span,
-.search-result img,
-#back-to-search,
 details summary {
     color: var(--accent);
 }
-.search-result span:hover,
-.search-result img:hover,
-#back-to-search:hover,
-details summary:hover {
+a:hover, details summary:hover {
     color: var(--accent-hover);
 }
 
@@ -42,14 +32,7 @@ symbol#icon-tv {
 symbol#icon-search {
   color: var(--accent-text);
 }
-/*
-search button svg {
-    height: 1.5em;
-    width: 1.5em;
-    margin: -.3em 0;
-    color: var(--accent-text);
-}
-*/
+
 table {
     width: 100%;
 }
@@ -65,8 +48,8 @@ th:last-of-type {
     display: none;
 }
 
-.search__result,
-.show--header {
+.result,
+.show__header {
     display: flex;
     flex-direction: row-reverse;
     align-items: flex-start;
@@ -81,8 +64,8 @@ th:last-of-type {
     }
 }
 
-#back-to-search,
-#search-summary {
+#back,
+.search__summary {
     margin-bottom: 1.3rem;
 }
 
@@ -91,7 +74,7 @@ th:last-of-type {
     left: -9999px;
 }
 
-form#_search {
+search form#search {
     margin-block: 2.6rem -.8rem;
 }
 
@@ -130,7 +113,7 @@ footer > div:first-of-type a {
         margin-block: .2rem;
     }
 
-    form#search input {
+    search form#search input {
         width: 70%;
     }
 }
