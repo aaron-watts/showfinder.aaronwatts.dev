@@ -20,11 +20,13 @@ define('PARTIALS', $root . 'partials' . DIRECTORY_SEPARATOR);
 
     <div class="show noscript hidden">
       <div class="show__header">
-        <h2 class="show__header--title"></h2>
-        <p class="show__header--id"></p>
-        <p class="show__header--status"></p>
+        <div>
+          <h2 class="show__header--title"></h2>
+          <p class="show__header--id"></p>
+          <p class="show__header--status"></p>
+        </div>
+        <img class="show__img" src="" alt="">
       </div>
-      <img class="show__img" src="" alt="">
 
       <details class="show__spoiler">
         <summary>Episodes</summary>
