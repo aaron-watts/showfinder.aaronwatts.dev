@@ -11,6 +11,8 @@ document.addEventListener('DOMContentLoaded', async function(_evt) {
 
   const { firstSeason, bySeason } = getSeasons(show._embedded.episodes);
 
+  document.querySelector('title').textContent = `${show.name} | TV Show Finder`
+  
   showElem.querySelector('.show__header--title').textContent = show.name;
   showElem.querySelector('.show__header--id').textContent = show.id;
   showElem.querySelector('.show__header--status').textContent = show.status;
