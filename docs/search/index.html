@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TV Show Finder</title>
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="stylesheet" href="/assets/css/simple.css">
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+
+<body>
+
+<header>
+  <a href="/">
+    <h1>
+      <svg>
+        <use href="/assets/svg/svg-map.svg#icon-tv" />
+      </svg>
+      TV Show Finder
+    </h1>
+  </a>
+  <search>
+    <form id="search" action="/search/">
+      <div>
+        <input type="text" name="q" id="q" placeholder="Search for Shows" required>
+        <button type="submit">
+          <span class="screen-reader-text">Search</span>
+          <svg>
+            <use href="/assets/svg/svg-map.svg#icon-search" />
+          </svg>
+        </button>
+      </div>
+    </form>
+  </search>
+</header>
+
+  <main>
+    <p class="search__summary">Showing results for</p>
+
+    <div class="results noscript hidden">
+      <template id="result">
+        <div class="result">
+          <div class="result__info">
+            <h2 class="result__title"><a></a></h2>
+            <p class="result__id"></p>
+            <p class="result__status"></p>
+          </div>
+          <a class="result__img--link"><img src="" alt=""></a>
+        </div>
+      </template>
+    </div>
+  </main>
+
+<p id="error" class="notice hidden"><b>Error</b> <span class="error__message"></span><br />Please reload or try again.</p>
+
+<noscript>
+  <p class="notice">This website requires JavaScript. Please ensure JavaScript is enabled and reload.</p>
+</noscript>
+
+<script>
+  document.querySelectorAll('.noscript').forEach(i => i.classList.remove('noscript'));
+</script>
+
+<footer>
+  <div>
+     <a href="https://aaronwatts.dev" target="_blank">aaronwatts.dev</a>
+  </div>
+  <div>
+    <a href="https://github.com/aaron-watts/tv.aaronwatts.dev" target="_blank">
+      <img id="github-logo" alt="Github Repo">
+    </a>
+  </div>
+  <div>
+    <a href="https://www.tvmaze.com/" target="_blank">
+      <img id="tvmaze" src="https://static.tvmaze.com/images/tvm-header-logo.png" alt="TV Maze">
+    </a>
+  </div>
+</footer>
+
+<script src="/assets/script/search.js"></script>
+
+</body>
+
+</html>
