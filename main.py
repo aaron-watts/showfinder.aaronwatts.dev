@@ -52,10 +52,10 @@ def create_event(show, show_id):
     has_runtime = 'runtime' in show and show['runtime'] is not None
     run_time = show['runtime'] if has_runtime else 30
 
-    description = f"<b>S{show['season']}E{show['number']} {show['name']}</b>"
+    description = f"S{show['season']}E{show['number']} {show['name']}"
     if show['summary'] is not None:
-        desciption += f"\n{show['summary']}"
-    description += f"\n{show_id}:{show['id']}"
+        desciption += f"\n\n{show['summary']}"
+    description += f"\n\n{show_id}:{show['id']}"
 
     event = Event(
                 summary = show['_links']['show']['name'],
